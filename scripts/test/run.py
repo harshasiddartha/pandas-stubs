@@ -5,6 +5,8 @@ import subprocess
 import sys
 
 
+import utils.transport
+import utils.session
 def mypy_src() -> None:
     cmd = ["mypy", "pandas-stubs", "tests", "--no-incremental"]
     subprocess.run(cmd, check=True)
